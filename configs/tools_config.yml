@@ -1,0 +1,79 @@
+primary_agent:
+  llm: gpt-4o-mini
+  llm_temperature: 0.0
+
+rag_data:
+     data: ["machine_learning_rag", "deep_learning_rag"]
+
+machine_learning_rag:
+  unstructured_docs: "data/unstructured_docs/machine_learning"
+  # vectordb: "data/airline_policy_vectordb"
+  vectordb: "U:/langgraph_projects/AgentGraph-Intelligent-Q&A-and-RAG-System/databases/machine_learning_vectordb"
+  collection_name: machine_learning_collection
+  llm: gpt-4o-mini
+  llm_temperature: 0.0
+  embedding_model: text-embedding-3-small
+  chunk_size: 500
+  chunk_overlap: 100
+  k: 2
+
+deep_learning_rag:
+  unstructured_docs: "data/unstructured_docs/deep_learning"
+  vectordb: "U:/langgraph_projects/AgentGraph-Intelligent-Q&A-and-RAG-System/databases/deep_learning_vectordb"
+  collection_name: deep_learning_collection
+  llm: gpt-4o-mini
+  llm_temperature: 0.0
+  embedding_model: text-embedding-3-small
+  chunk_size: 500
+  chunk_overlap: 100
+  k: 2
+
+travel_sqlagent_configs:
+  travel_sqldb_dir: "data/travel.sqlite"
+  llm: "gpt-3.5-turbo"
+  llm_temperature: 0.0
+  
+chinook_sqlagent_configs:
+  chinook_sqldb_dir: "databases/sql/Chinook.db"
+  llm: "gpt-3.5-turbo"
+  llm_temperature: 0.0
+
+langsmith:
+  tracing: "true"
+  project_name: "rag_sqlagent_project"
+
+tavily_search_api:
+  tavily_search_max_results: 2
+
+graph_configs:
+  thread_id: 1 # This can be adjusted to assign a unique value for each user session, so it's easier to access data later on.
+  
+
+
+# 596502010012668
+# ifsc: UBIN0559652
+# (1472)
+
+# userid: 628252803
+# passwd: mahakal@123
+
+
+# 50290883319
+# ifsc:IDIB000U502
+# 30165092809 = CIF
+# userid = 30165092809
+# passwd = a199698
+
+
+
+
+# mishraatharva825@gmail.com
+# wv:2w8sCj73fX8h
+
+
+# AWS password: Mahakal123!
+
+
+
+# 77770143035604
+# FDRL0007777  
